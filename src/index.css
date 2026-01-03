@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  background-color: #f8f9fa;
+  color: #1a1a1a;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--tg-theme-bg-color, #f8f9fa);
+  color: var(--tg-theme-text-color, #1a1a1a);
+}
+
+.chat-bubble {
+  max-width: 85%;
+}
+
+pre {
+  background-color: #1e1e1e !important;
+  color: #e6e6e6 !important;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  overflow-x: auto;
+  margin: 0.5rem 0;
+  position: relative;
+}
+
+code {
+  font-family: 'Fira Code', 'Courier New', Courier, monospace;
+}
+
+input:focus {
+  outline: none !important;
+  --tw-ring-color: transparent !important;
+  box-shadow: none !important;
+}
+
+.btm-nav button.active {
+  color: black !important;
+  border-top-color: black !important;
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.animate-slide-left {
+  animation: slideLeft 0.3s ease-out;
+}
